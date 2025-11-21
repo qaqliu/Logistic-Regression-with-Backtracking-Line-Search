@@ -1,0 +1,55 @@
+experiment_1:
+  n: 4000
+  d: 40
+  lmbd: 0.01
+  random_seed: 42
+
+  alpha_0: 1.0
+  gamma: 0.5
+  c: 0.0001
+  iter: 5000
+  log_freq: 1000
+
+  save_dir: results
+
+experiment_2:
+  n: 8000
+  d: 80
+  lmbd: 0.01
+  random_seed: 42
+
+  alpha_0: 1.0
+  gamma: 0.5
+  c: 0.0001
+  iter: 8000
+  log_freq: 1000
+
+  save_dir: results
+
+experiment_3:
+  n: 16000
+  d: 160
+  lmbd: 0.01
+  random_seed: 42
+
+  alpha_0: 1.0
+  gamma: 0.5
+  c: 0.0001
+  iter: 10000
+  log_freq: 1000
+
+  save_dir: results
+
+experiment_4:
+  n: 32000
+  d: 320
+  lmbd: 0.01
+  random_seed: 42
+
+  alpha_0: 1.0
+  gamma: 0.5
+  c: 0.0001
+  iter: 15000
+  log_freq: 1000
+
+  save_dir: results

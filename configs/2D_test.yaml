@@ -1,0 +1,13 @@
+n: 200
+d: 2
+lmbd: 0.01
+random_seed: 42
+
+alpha_0: 1.0
+gamma: 0.5
+c: 0.0001
+iter: 200
+initial_x: [0.0, 0.0]
+log_freq: 40
+
+save_dir: results
